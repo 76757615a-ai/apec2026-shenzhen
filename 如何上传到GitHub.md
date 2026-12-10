@@ -7,18 +7,18 @@
 1. 用一个**不绑定真实姓名**的账号登录 GitHub（邮箱可用专用邮箱）。
 2. 右上角 `+` → **New repository**。
 3. Repository name 填 `apec2026-shenzhen`；Description 填：
-   `2026 深圳 APEC 发言资料库：19 篇官方全文、101 条可验证主张、193 份中文 PDF。`
+   `2026 深圳 APEC 发言资料库：19 篇官方全文、101 条可验证主张、141 份中文 PDF。`
 4. 选 **Public**；**不要**勾选 Add a README / .gitignore / license（本文件夹已自带）。
 5. Create repository。
 
 ## 二、上传（二选一）
 
-### 方式 A：GitHub Desktop（推荐，193 个文件更稳）
+### 方式 A：GitHub Desktop（推荐，141 个文件更稳）
 
 1. 安装 GitHub Desktop，登录同一账号。
 2. `File` → `Add local repository` → 选择本文件夹 `01_GitHub_仓库`。
 3. 提示 “not a Git repository” 时点 **create a repository**，Name 填 `apec2026-shenzhen`，Create。
-4. 左下角 Summary 填 `APEC 2026 Shenzhen knowledge base: 193 PDFs`，点 **Commit to main**。
+4. 左下角 Summary 填 `APEC 2026 Shenzhen knowledge base: 141 PDFs`，点 **Commit to main**。
 5. 点 **Publish repository**，取消勾选 “Keep this code private”，Publish。
 
 ### 方式 B：命令行（已安装 Git）
@@ -28,7 +28,7 @@
 ```powershell
 git init
 git add .
-git commit -m "APEC 2026 Shenzhen knowledge base: 19 speeches, 101 claims, 193 PDFs"
+git commit -m "APEC 2026 Shenzhen knowledge base: 19 speeches, 101 claims, 141 PDFs"
 git branch -M main
 git remote add origin https://github.com/<你的账号>/apec2026-shenzhen.git
 git push -u origin main
