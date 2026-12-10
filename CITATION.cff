@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this knowledge base, please cite it as below."
+title: "2026 深圳 APEC 发言资料库"
+abstract: "2026 年深圳 APEC 领导人会议周讲话、成果文件、倡议、会晤与工商论坛的可溯源中文资料集：15 篇官方全文、83 条可验证主张、167 份 PDF。"
+authors:
+  - name: "APEC 2026 资料库编者（个人独立整理）"
+version: "0.3"
+date-released: "2026-11-19"
+license: "CC-BY-NC-SA-4.0"
+type: dataset
+keywords:
+  - APEC
+  - 2026 Shenzhen
+  - Asia-Pacific
+  - speeches
+  - knowledge base
